@@ -93,4 +93,3 @@ function showResult() {
         <button onclick="startQuiz()">Restart Quiz</button>
     `;
 }
-}
