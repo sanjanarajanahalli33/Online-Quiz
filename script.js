@@ -7,7 +7,7 @@ const questions = [
             "Hyperlinks Text Mark Language",
             "Home Tool Markup Language"
         ],
-        answer: 1
+        answer: 0
     },
     {
         question: "Which language is used for styling web pages?",
@@ -32,7 +32,7 @@ const questions = [
             "Central Program Utility",
             "Control Processing User"
         ],
-        answer: 1
+        answer: 0
     }
 ];
 
