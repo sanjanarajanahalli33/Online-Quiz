@@ -87,5 +87,10 @@ if (currentQuestion < questions.length) {
 }
 
 function showResult() {
-document.querySelector(".quiz-container").innerHTML = "<h1>Quiz Completed!</h1> <h2>Your Score: ${score}/${questions.length}</h2> <button onclick="startQuiz()">Restart Quiz</button>";
+    document.querySelector(".quiz-container").innerHTML = `
+        <h1>Quiz Completed!</h1>
+        <h2>Your Score: ${score}/${questions.length}</h2>
+        <button onclick="startQuiz()">Restart Quiz</button>
+    `;
+}
 }
